@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.1"
+  version: "1.0"
 
 package:
   name: ccache-storage-redis
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/ccache/ccache-storage-redis/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 56cd23972860ba2caa17efffcff31dc9a327cfd717217ab680cac8e94871c006
+  sha256: 955d2a8b7f034c1524b541e8de39f1be9aa65715e20df9cbc3e6dac4f85021ec
   target_directory: src
 
 build:
